@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<meta charset="UTF-8">
+<head>
+<title>Forms</title>
+</head>
+<body>
+<label>Browser: <input list = "browsers"></label>
+<datalist id="browsers">
+<option value="Chrome">
+<option value="Firefox">
+</datalist>
+<form oninput="total.value = qty.value * 50">
+Quantity: <input type="number" id="qty" value="2">
+Total: <output name="total">100</output>
+</form>
+</body>
+</html>
+

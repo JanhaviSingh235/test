@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Canvas</title>
+</head>
+<body>
+<canvas id="c" width="300" height="150"></canvas>
+<script>
+    const x = document.getElementById("c").getContext("2d");
+    x.fillStyle = "red";
+    x.fillRect(20, 20, 120, 80);
+    x.arc(220, 60, 40, 0, 2* Math.PI);
+    x.stroke();
+    x.beginPath();
+</script>
+</body>
+</html>
+
